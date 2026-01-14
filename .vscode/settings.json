@@ -1,0 +1,8 @@
+{
+    "launch": {
+
+        // "configurations": [],
+        // "compounds": [],
+        "editor.suggest.snippetsPreventQuickSuggestions": false
+    }
+}
